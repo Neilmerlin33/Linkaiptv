@@ -1,0 +1,259 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/A&E.png",A&E HD
+http://172.11.11.3:4585/A_E_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/AMC.png",AMC HD
+http://172.11.11.3:4585/AMC_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Atres%20Series%20HD.png",ATRES SERIES HD
+http://172.11.11.3:4585/ATRES_SERIES_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/AXN.png",AXN HD
+http://172.11.11.3:4585/AXN_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Am%C3%A9rica%20TV%20(PE).png",America TV HD
+http://172.11.11.3:4585/AMERICATV_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Animal%20Planet.png",Animal Planet HD
+http://172.11.11.3:4585/ANIMAL_PLANET_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Cartoon%20Network.png",Cartoon Network HD
+http://172.11.11.3:4585/CARTOON_NETWORK_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Cinecanal.png",Cinecanal HD
+http://172.11.11.3:4585/CINECANAL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Cinemax%20(Latinoam%C3%A9rica).png",Cinemax HD
+http://172.11.11.3:4585/CINEMAX_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Comedy%20Central%20(Latinoam%C3%A9rica).png",Comedy Central HD
+http://172.11.11.3:4585/COMEDI_CENTRAL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Home%20&%20Health.png",Discovery H&H HD
+http://172.11.11.3:4585/DISCOVERY_H_H_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Kids.png",Discovery Kids HD
+http://172.11.11.3:4585/DISCOVERY_KIDS_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Theater.png",Discovery Theater HD
+http://172.11.11.3:4585/DISCOVERY_THEATHER_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20World.png",Discovery World HD
+http://172.11.11.3:4585/DISCOVERY_WORLD_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Disney%20Channel%20(Latinoam%C3%A9rica).png",Disney HD
+http://172.11.11.3:4585/DISNEY_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/E!.png",E! HD
+http://172.11.11.3:4585/ENTRETAIMENT_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%202.png",ESPN 2 HD
+http://172.11.11.3:4585/ESPN_2_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%203.png",ESPN 3 HD
+http://172.11.11.3:4585/ESPN_3_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%204.png",ESPN 4 HD
+http://172.11.11.3:4585/ESPN_4_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%20Premium.png",ESPN Premium HD
+http://172.11.11.3:4585/ESPN_PREMIUM_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN.png",ESPN HD
+http://172.11.11.3:4585/ESPN_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/El%20Gourmet.png",El Gourmet HD
+http://172.11.11.3:4585/EL_GOURMET_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20Family%20(Latinoam%C3%A9rica).png",HBO Family HD
+http://172.11.11.3:4585/HBO_FAMILY_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/FX%20(Latinoam%C3%A9rica).png",FX HD
+http://172.11.11.3:4585/FX_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Food%20Network.png",Food Network HD
+http://172.11.11.3:4585/FOOD_NETWORK_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20Xtreme%20(Latinoam%C3%A9rica).png",HBO XTREME HD
+http://172.11.11.3:4585/HBO_XTREME_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/GOLPERU.png",GOLPERU HD
+http://172.11.11.3:4585/GOL_PERU_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%202.png",HBO 2 HD
+http://172.11.11.3:4585/HBO_2_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20(Latinoam%C3%A9rica).png",HBO HD
+http://172.11.11.3:4585/HBO_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20Pop.png",HBO POP HD
+http://172.11.11.3:4585/HBO_POP_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/History.png",History Channel HD
+http://172.11.11.3:4585/HISTORY_CHANNEL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Investigation%20Discovery.png",ID HD
+http://172.11.11.3:4585/ID_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Kanal%20D%20Drama.png",Kanal D Drama HD
+http://172.11.11.3:4585/KANAL_D_DRAMA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Latina%20Televisi%C3%B3n.png",Latina HD
+http://172.11.11.3:4585/LATINA_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Liga%201%20MAX.png",Liga 1 MAX HD
+http://172.11.11.3:4585/LIGA_1_MAX/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MTV%20(Latinoam%C3%A9rica).png",MTV HD
+http://172.11.11.3:4585/MTV_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Movistar%20Deportes%20(PE).png",Movistar Deportes HD
+http://172.11.11.3:4585/MOVISTAR_DEPORTES_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/National%20Geographic.png",Nat Geo HD
+http://172.11.11.3:4585/NAT_GEO_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Nickelodeon.png",Nick HD
+http://172.11.11.3:4585/NICK_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Paramount%20Network%20(Latinoam%C3%A9rica).png",Paramount HD
+http://172.11.11.3:4585/PARAMOUNT_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Pasiones.png",Pasiones HD
+http://172.11.11.3:4585/PASIONES_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Star%20Channel%20(Latinoam%C3%A9rica).png",STAR CHANNEL HD
+http://172.11.11.3:4585/STAR_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Sony%20Channel.png",Sony HD
+http://172.11.11.3:4585/STAR_CHANNEL/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Space.png",Space HD
+http://172.11.11.3:4585/SPACE_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Stingray%20Concerts.png",Stingray Concerts HD
+http://172.11.11.3:4585/STINGRAY_CONCERTS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Studio%20Universal%20(Latinoam%C3%A9rica).png",Studio Universal HD
+http://172.11.11.3:4585/STUDIO_UNIVERSAL/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Sun%20Channel.png",Sun Channel HD
+http://172.11.11.3:4585/SUN_CHANNEL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TNT.png",TNT HD
+http://172.11.11.3:4585/TNT_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TNT%20Series%20(Latinoam%C3%A9rica).png",TNT Series HD
+http://172.11.11.3:4585/TNT_SERIES_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TV%20M%C3%A1s%20(PE).png",TV+ HD
+http://172.11.11.3:4585/TV_MAS_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Universal%20Channel%20(Latinoam%C3%A9rica).png",UNIVERSAL CHANNEL HD
+http://172.11.11.3:4585/UNIVERSAL_CHANNEL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Warner%20Channel.png",Warner Channel HD
+http://172.11.11.3:4585/WARNER_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Adult%20Swim%20(Latinoam%C3%A9rica).png",Adult Swim HD
+http://172.11.11.3:4585/ADULT_SWING/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Canal%2013%20(CL).png",Canal 13 HD
+http://172.11.11.3:4585/CANAL_13_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Caracol%20Televisi%C3%B3n.png",Caracol HD
+http://172.11.11.3:4585/CARACOL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DHE%20HD.png",DHE HD
+http://172.11.11.3:4585/DHE_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Channel.png",Discovery HD
+http://172.11.11.3:4585/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%206.png",ESPN 6 HD
+http://172.11.11.3:4585/ESPN_6_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%207.png",ESPN 7 HD
+http://172.11.11.3:4585/ESPN_7_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/History%202.png",History 2 HD
+http://172.11.11.3:4585/HISTORY_2_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/La%20Red%20(CL).png",La Red HD
+http://172.11.11.3:4585/LA_RED/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Las%20Estrellas%20(Latinoam%C3%A9rica).png",Las Estrellas HD
+http://172.11.11.3:4585/LAS_ESTRELLAS_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Plim%20Plim.png",PLIM PLIM HD
+http://172.11.11.3:4585/PLIN_PLIN/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Love%20Nature.png",Love Nature HD
+http://172.11.11.3:4585/LOVE_NATURE_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Mega%20(CL).png",MEGA HD
+http://172.11.11.3:4585/MEGA_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MTV%2000s.png",MTV 00s
+http://172.11.11.3:4585/MTV_00S/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MTV%20Live.png",MTV LIVE HD
+http://172.11.11.3:4585/MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NTV%20(CL).png",NTV HD
+http://172.11.11.3:4585/NTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/RCN%20Televisi%C3%B3n.png",RCN HD
+http://172.11.11.3:4585/RCN_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TNT%20Sports%20Premium%20(AR).png",TNT Sports Premiun HD
+http://172.11.11.3:4585/TNT_SPORTS_PREMIUM/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TVN%20(CL).png",TVN HD
+http://172.11.11.3:4585/TVN_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TyC%20Sports.png",TyC Sports HD
+http://172.11.11.3:4585/TYC_SPORTS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Cartoonito%20(Latinoam%C3%A9rica).png",Cartoonito
+http://172.11.11.3:4585/CARTOONITO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/BabyTV.png",BABY TV
+http://172.11.11.3:4585/BABY_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ATV%20(PE).png",ATV HD
+http://172.11.11.3:4585/ATV_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ATV%20Sur.png",ATV Sur HD
+http://172.11.11.3:4585/ATV_SUR/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ATV+.png",ATV+ HD
+http://172.11.11.3:4585/ATV_MAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Bethel%20TV%20(PE).png",Bethel HD
+http://172.11.11.3:4585/BETHEL_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/De%20Pelicula.png",De Pelicula SD
+http://172.11.11.3:4585/DE_PELICULA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Turbo.png",Discovery Turbo SD
+http://172.11.11.3:4585/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DW%20(Espa%C3%B1ol).png",DW Español SD
+http://172.11.11.3:4585/DW_ESP/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Exitosa%20Noticias.png",Exitosa HD
+http://172.11.11.3:4585/EXITOSA_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Global%20Televisi%C3%B3n.png",Global HD
+http://172.11.11.3:4585/GLOBAL_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Golden%20Edge.png",Golden Edge SD
+http://172.11.11.3:4585/GOLDEN_EDGE/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Distrito%20Comedia.png",Distrito Comedia
+http://172.11.11.3:4585/DISTRITO_COMEDIA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/IPe%20(PE).png",IPe HD
+http://172.11.11.3:4585/IPE/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Justicia%20TV%20(PE).png",Justicia TV HD
+http://172.11.11.3:4585/JUSTICIA_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Karibe%C3%B1a%20TV.png",Karibeña HD
+http://172.11.11.3:4585/KARIBENA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Panamericana%20Televisi%C3%B3n.png",Panamericana HD
+http://172.11.11.3:4585/PANAMERICANA_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/RPP%20TV.png",RPP HD
+http://172.11.11.3:4585/RPP/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TLC%20(Latinoam%C3%A9rica).png",TLC SD
+http://172.11.11.3:4585/TLC/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Tooncast.png",Tooncast SD
+http://172.11.11.3:4585/TOONCAST/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Top%20Latino.png",Top Latino HD
+http://172.11.11.3:4585/TOP_LATINO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TV%20Per%C3%BA%207.3.png",TVPeru 7.3 HD
+http://172.11.11.3:4585/TV_PERU_7.3_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TV%20Per%C3%BA.png",TVPeru HD
+http://172.11.11.3:4585/TV_PERU_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Via%20X.png",ViaX SD
+http://172.11.11.3:4585/VIAX_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Willax.png",Willax HD
+http://172.11.11.3:4585/WILLAX_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Tlnovelas.png",Tlnovelas HD
+http://172.11.11.3:4585/TLNOVELAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DirecTV%20Sports.png",DirecTV Sports HD
+http://172.11.11.3:4585/DIRECTV_SPORTS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Liga%201%20(PE).png",Liga 1 HD
+http://172.11.11.3:4585/LIGA_1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Nick%20Jr%20(Latinoam%C3%A9rica).png",Nick Jr HD
+http://172.11.11.3:4585/NICK_JUNIOR/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Telemundo%20(Latinoam%C3%A9rica).png",Telemundo HD
+http://172.11.11.3:4585/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Canal%20N.png",Canal N HD
+http://172.11.11.3:4585/CANAL_N/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Cine%20Latino.png",Cine Latino
+http://172.11.11.3:4585/CINELATINO/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Discovery%20Science.png",Discovery Science HD
+http://172.11.11.3:4585/DISCOVERY_SCIENCE_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Fun%20Box.png",Fun Box HD
+http://172.11.11.3:4585/FUNBOX/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/FreeTV.png",FreeTV HD
+http://172.11.11.3:4585/FREE_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Universal%20Comedy.png",Universal comedy
+http://172.11.11.3:4585/UNIVERSAL_COMEDY/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Nativa%20TV.png",Nativa HD
+http://172.11.11.3:4585/NATIVA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/RT%20(Espa%C3%B1ol).png",RT HD
+http://172.11.11.3:4585/RT/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/teleSUR.png",Telesur HD
+http://172.11.11.3:4585/TELESUR/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Golden%20Premier%202.png",GOLDEN PREMIER 2 HD
+http://172.11.11.3:4585/GOLDEN_PREMIER/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Universal%20Premier.png",Universal Premier
+http://172.11.11.3:4585/UNIVERSAL_PREMIER/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Viva%20TV%20(PE).png",VIVA HD
+http://172.11.11.3:4585/VIVA/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Viva%20M%C3%A1s%20(PE).png",VIVA+ HD
+http://172.11.11.3:4585/VIVA_MAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Az%20Corazones.png",AZ Corazones
+http://172.11.11.3:4585/AZ_CORAZON/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/CNN%20Espa%C3%B1ol.png",CNN Español
+http://172.11.11.3:4585/CNN_ESP/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Disney%20Junior%20(Latinoam%C3%A9rica).png",Disney Junior
+http://172.11.11.3:4585/DISNEY_JUNIOR/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20Mundi.png",HBO MUNDI HD
+http://172.11.11.3:4585/HBO_MUNDI/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/HBO%20Plus%20(Latinoam%C3%A9rica).png",HBO+
+http://172.11.11.3:4585/HBO_PLUS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/PX%20Sports.png",PX SPORTS
+http://172.11.11.3:4585/PX_SPORTS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TeenNick.png",Teen Nick
+http://172.11.11.3:4585/TEEN_NICK/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/ESPN%205.png",ESPN 5 HD
+http://172.11.11.3:4585/ESPN_5_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Golden.png",Golden 
+http://172.11.11.3:4585/GOLDEN_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TNT%20Novelas.png",TNT Novelas
+http://172.11.11.3:4585/TNT_NOVELAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/DirecTV%2B.png",DirecTV+
+http://172.11.11.3:4585/DIRECTV_MAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Lifetime%20(Latinoam%C3%A9rica).png",Lifetime
+http://172.11.11.3:4585/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Folklore%20TV.png",Folklore TV HD
+http://172.11.11.3:4585/FOLKLORE_TV/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/Golden%20Premier.png",Golden Premiere
+http://172.11.11.3:4585/GOLDEN_PREMIER/index.m3u8
